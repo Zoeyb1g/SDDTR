@@ -1,0 +1,8 @@
+{
+  "n_seeds": 20,
+  "n_eval": 2000,
+  "runtime_s": 3627.3,
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "scipy": ""
+}

@@ -1,0 +1,52 @@
+{
+  "n_leaves": 32,
+  "n_in_band": 8,
+  "n_out_band": 24,
+  "agree_in_band": 0.6525720956549501,
+  "agree_out_band": 0.674801484846561,
+  "coverage_agreement_spearman": 0.007331378299120234,
+  "p": 0.9682342625092059,
+  "agree_min": 0.34474327628361856,
+  "agree_max": 0.9166666666666666,
+  "frac_below_060": 0.3125,
+  "frac_below_060_in_band": 0.375,
+  "frac_below_060_out_band": 0.2916666666666667,
+  "weighted_agree": 0.687,
+  "exact_fidelity": 0.687,
+  "band_robustness": {
+    "definition": "叶节点样本平均掌握度落在 [0.52, 0.68]，或平均难度落在 [0.46, 0.59]",
+    "narrow": {
+      "range": [
+        0.57,
+        0.63
+      ],
+      "n": 8,
+      "agree_in": 0.6525720956549501,
+      "agree_out": 0.674801484846561,
+      "frac_below_in": 0.375,
+      "frac_below_out": 0.2916666666666667
+    },
+    "wide": {
+      "range": [
+        0.47,
+        0.73
+      ],
+      "n": 11,
+      "agree_in": 0.642679373050939,
+      "agree_out": 0.6831590141903207,
+      "frac_below_in": 0.36363636363636365,
+      "frac_below_out": 0.2857142857142857
+    },
+    "tercile": {
+      "range": [
+        0.4376,
+        0.6004
+      ],
+      "n": 10,
+      "agree_in": 0.6204103345282763,
+      "agree_out": 0.691441320739741,
+      "frac_below_in": 0.5,
+      "frac_below_out": 0.22727272727272727
+    }
+  }
+}

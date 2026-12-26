@@ -1,0 +1,158 @@
+{
+  "POR_sensitivity": {
+    "n_students": 649,
+    "n_states": 1947,
+    "rank_rho_mean": {
+      "ability": 0.9944115228362205,
+      "interest": 0.9980816334323102,
+      "fatigue": 0.9986679460297774,
+      "difficulty": 0.9973760929591439
+    },
+    "rank_rho_min": {
+      "ability": 0.9713349602460818,
+      "interest": 0.9931151175337266,
+      "fatigue": 0.9938790583461354,
+      "difficulty": 0.991999657592878
+    },
+    "action_agreement_mean": 0.8967950693374424,
+    "action_agreement_min": 0.6954288649203904,
+    "action_agreement_p05": 0.7903441191576784,
+    "mean_abs_action_shift": 0.10320493066255779
+  },
+  "POR_external": {
+    "ability": {
+      "rho": 0.1619002725774923,
+      "p": 3.414416740139817e-05
+    },
+    "interest": {
+      "rho": 0.3693634317964897,
+      "p": 2.0753518615466987e-22
+    },
+    "fatigue": {
+      "rho": 0.002683224788271014,
+      "p": 0.9456066982313651
+    },
+    "backtracks": {
+      "rho": -0.4781121935430756,
+      "p": 2.244462867378413e-38
+    },
+    "mastery": {
+      "rho": 0.9762672680614191,
+      "p": 0.0
+    },
+    "auc_g1_only": 0.9419216757741349,
+    "auc_g1_states": 0.945591985428051
+  },
+  "POR_behavior": {
+    "spearman_action_mastery": 0.8067340915372543,
+    "p": 5.83098661776833e-150,
+    "action_dist": {
+      "0": 0.0108,
+      "1": 0.2357,
+      "2": 0.5501,
+      "3": 0.2034
+    },
+    "grade_by_action": [
+      {
+        "action": 0,
+        "n": 7,
+        "grade_mean": 2.86
+      },
+      {
+        "action": 1,
+        "n": 153,
+        "grade_mean": 8.58
+      },
+      {
+        "action": 2,
+        "n": 357,
+        "grade_mean": 12.11
+      },
+      {
+        "action": 3,
+        "n": 132,
+        "grade_mean": 15.7
+      }
+    ],
+    "challenge_rate_low_mastery": 0.0,
+    "high_support_rate_high_mastery": 0.0
+  },
+  "MAT_sensitivity": {
+    "n_students": 395,
+    "n_states": 1185,
+    "rank_rho_mean": {
+      "ability": 0.9930942554550584,
+      "interest": 0.999653251442342,
+      "fatigue": 0.9983027356526276,
+      "difficulty": 0.9972084976215928
+    },
+    "rank_rho_min": {
+      "ability": 0.967368093578531,
+      "interest": 0.9954771927261986,
+      "fatigue": 0.9919683169923893,
+      "difficulty": 0.9902860124732517
+    },
+    "action_agreement_mean": 0.8968973277074542,
+    "action_agreement_min": 0.6902953586497891,
+    "action_agreement_p05": 0.7918987341772152,
+    "mean_abs_action_shift": 0.10313080168776372
+  },
+  "MAT_external": {
+    "ability": {
+      "rho": 0.03068236172800577,
+      "p": 0.5431805220781353
+    },
+    "interest": {
+      "rho": 0.13696761327041393,
+      "p": 0.006402726086093199
+    },
+    "fatigue": {
+      "rho": -0.026983167019463003,
+      "p": 0.592872787436429
+    },
+    "backtracks": {
+      "rho": -0.45075747205375677,
+      "p": 3.658917332386482e-21
+    },
+    "mastery": {
+      "rho": 0.9590479389609117,
+      "p": 2.096881736378923e-217
+    },
+    "auc_g1_only": 0.9202902757619739,
+    "auc_g1_states": 0.9263280116110306
+  },
+  "MAT_behavior": {
+    "spearman_action_mastery": 0.8370232542654866,
+    "p": 5.787346702530975e-105,
+    "action_dist": {
+      "0": 0.0684,
+      "1": 0.3139,
+      "2": 0.4481,
+      "3": 0.1696
+    },
+    "grade_by_action": [
+      {
+        "action": 0,
+        "n": 27,
+        "grade_mean": 2.07
+      },
+      {
+        "action": 1,
+        "n": 124,
+        "grade_mean": 7.33
+      },
+      {
+        "action": 2,
+        "n": 177,
+        "grade_mean": 11.72
+      },
+      {
+        "action": 3,
+        "n": 67,
+        "grade_mean": 16.03
+      }
+    ],
+    "challenge_rate_low_mastery": 0.0,
+    "high_support_rate_high_mastery": 0.0
+  }
+}

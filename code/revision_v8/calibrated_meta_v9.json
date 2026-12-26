@@ -1,0 +1,30 @@
+{
+  "n_seeds": 20,
+  "n_eval": 1000,
+  "delta": -2.6740795100791788,
+  "m25": 0.4549999999999999,
+  "m50": 0.5862459949999999,
+  "m75": 0.7611759949999998,
+  "fat75": 0.6949204578445258,
+  "spearman_reward": 0.6923076923076923,
+  "p_reward": 0.006071048749990053,
+  "spearman_success": 0.7054945054945055,
+  "p_success": 0.004819557979048524,
+  "runtime_s": 1034.5,
+  "common_policies": [
+    "SDDTR",
+    "distilled_dt5",
+    "fixed",
+    "heuristic",
+    "mlp_blackbox",
+    "no_conservative",
+    "no_feedback",
+    "no_profile",
+    "oracle",
+    "random",
+    "shallow_tree",
+    "strong_conservative",
+    "zpd_hysteresis",
+    "zpd_rule"
+  ]
+}

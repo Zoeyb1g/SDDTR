@@ -1,0 +1,32 @@
+[
+  {
+    "env": "probit",
+    "spearman_rank_mean": 0.9916666666666668,
+    "spearman_rank_min": 0.9761904761904763,
+    "sddtr_reward": 464.24907191242085,
+    "rule_reward": 424.44487262847633,
+    "delta_reward": 39.80419928394445,
+    "p_reward": 4.1958599546814523e-23,
+    "sddtr_success": 0.9911
+  },
+  {
+    "env": "multiplicative",
+    "spearman_rank_mean": 0.9833333333333332,
+    "spearman_rank_min": 0.9523809523809524,
+    "sddtr_reward": 419.24626396589304,
+    "rule_reward": 376.6962180599322,
+    "delta_reward": 42.55004590596084,
+    "p_reward": 1.7817316122021714e-27,
+    "sddtr_success": 0.8796000000000002
+  },
+  {
+    "env": "neg_binomial",
+    "spearman_rank_mean": 0.9880952380952379,
+    "spearman_rank_min": 0.9523809523809524,
+    "sddtr_reward": 420.0947495956022,
+    "rule_reward": 379.07545366812417,
+    "delta_reward": 41.01929592747799,
+    "p_reward": 9.94857336938002e-20,
+    "sddtr_success": 0.9229499999999999
+  }
+]

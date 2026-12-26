@@ -1,0 +1,2 @@
+﻿auc_mean,auc_std,acc_mean,acc_std,rmse_mean,rmse_std,brier_mean,brier_std,n_test_mean,n_test_std,model,n_reps
+0.6787557098651179,0.005831609295576875,0.6740913301312494,,0.481661912749168,,0.23200668816604733,,51575.2,,bkt,5

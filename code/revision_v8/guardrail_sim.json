@@ -1,0 +1,26 @@
+{
+ "STD": {
+  "raw_success": 0.921,
+  "guard_success": 0.921,
+  "raw_reward": 420.3136801615776,
+  "guard_reward": 420.19991732824434,
+  "fire_rate": 0.0011,
+  "risky_n": 574,
+  "risky_chal_raw": 0.0,
+  "risky_chal_guard": 0.0,
+  "fired_total": 55,
+  "decisions": 50000
+ },
+ "ENV_HARDER": {
+  "raw_success": 0.8227,
+  "guard_success": 0.8214,
+  "raw_reward": 365.58125646856564,
+  "guard_reward": 365.0830078523569,
+  "fire_rate": 0.00348,
+  "risky_n": 920,
+  "risky_chal_raw": 0.0,
+  "risky_chal_guard": 0.0,
+  "fired_total": 174,
+  "decisions": 50000
+ }
+}

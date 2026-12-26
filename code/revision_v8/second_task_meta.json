@@ -1,0 +1,17 @@
+{
+  "n_seeds": 20,
+  "n_eval": 2000,
+  "stages": 3,
+  "offsets": [
+    0.0,
+    0.1,
+    0.04
+  ],
+  "succ_count": 2,
+  "mastery_thresh": 0.6,
+  "ensemble_success": 0.897775,
+  "ensemble_reward": 298.9822348874489,
+  "success_mode": "probit",
+  "mastery_mode": "multiplicative",
+  "bt_mode": "nb"
+}

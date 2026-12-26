@@ -1,0 +1,6 @@
+{
+  "fidelity_train": 0.687,
+  "n_train": 12000,
+  "n_leaves": 32,
+  "depth": 5
+}

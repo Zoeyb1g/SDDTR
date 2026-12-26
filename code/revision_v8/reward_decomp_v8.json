@@ -1,0 +1,148 @@
+{
+  "n_seeds": 5,
+  "n_eval": 2000,
+  "label_flips_when_weight_zeroed": {
+    "v_w_success": 0,
+    "v_w_gain": 0,
+    "v_w_time": 0,
+    "v_w_backtracks": 0,
+    "v_w_fail": 0
+  },
+  "components": {
+    "SDDTR": {
+      "success": 454.73,
+      "gain": 97.499,
+      "time": -141.017,
+      "backtrack": -20.854,
+      "failure": -6.79,
+      "bonus": 36.924,
+      "total": 420.491
+    },
+    "fixed": {
+      "success": 429.85,
+      "gain": 85.067,
+      "time": -146.151,
+      "backtrack": -38.223,
+      "failure": -10.522,
+      "bonus": 33.632,
+      "total": 353.653
+    },
+    "mlp_blackbox": {
+      "success": 461.44,
+      "gain": 100.614,
+      "time": -139.714,
+      "backtrack": -16.564,
+      "failure": -5.784,
+      "bonus": 37.68,
+      "total": 437.672
+    },
+    "oracle": {
+      "success": 465.24,
+      "gain": 102.313,
+      "time": -138.98,
+      "backtrack": -14.344,
+      "failure": -5.214,
+      "bonus": 38.076,
+      "total": 447.092
+    },
+    "shallow_tree": {
+      "success": 427.06,
+      "gain": 87.626,
+      "time": -149.391,
+      "backtrack": -34.63,
+      "failure": -10.941,
+      "bonus": 32.496,
+      "total": 352.219
+    },
+    "zpd_hysteresis": {
+      "success": 438.6,
+      "gain": 91.636,
+      "time": -146.658,
+      "backtrack": -29.303,
+      "failure": -9.21,
+      "bonus": 34.556,
+      "total": 379.621
+    }
+  },
+  "leave_one_out_ranking": {
+    "success": {
+      "oracle": -18.15,
+      "mlp_blackbox": -23.77,
+      "SDDTR": -34.24,
+      "zpd_hysteresis": -58.98,
+      "shallow_tree": -74.84,
+      "fixed": -76.2
+    },
+    "gain": {
+      "oracle": 344.78,
+      "mlp_blackbox": 337.06,
+      "SDDTR": 322.99,
+      "zpd_hysteresis": 287.99,
+      "fixed": 268.59,
+      "shallow_tree": 264.59
+    },
+    "time": {
+      "oracle": 586.07,
+      "mlp_blackbox": 577.39,
+      "SDDTR": 561.51,
+      "zpd_hysteresis": 526.28,
+      "shallow_tree": 501.61,
+      "fixed": 499.8
+    },
+    "backtrack": {
+      "oracle": 461.44,
+      "mlp_blackbox": 454.24,
+      "SDDTR": 441.35,
+      "zpd_hysteresis": 408.92,
+      "fixed": 391.88,
+      "shallow_tree": 386.85
+    },
+    "failure": {
+      "oracle": 452.31,
+      "mlp_blackbox": 443.46,
+      "SDDTR": 427.28,
+      "zpd_hysteresis": 388.83,
+      "fixed": 364.18,
+      "shallow_tree": 363.16
+    }
+  },
+  "loo_sddtr_gap": {
+    "success": {
+      "fixed": 41.9588225049448,
+      "zpd_hysteresis": 24.74053353463838,
+      "shallow_tree": 40.602038111925545,
+      "mlp_blackbox": -10.470786610464096,
+      "oracle": -16.090072165598908
+    },
+    "gain": {
+      "fixed": 54.40721684087242,
+      "zpd_hysteresis": 35.00745046662547,
+      "shallow_tree": 58.39924283219125,
+      "mlp_blackbox": -14.065548799565079,
+      "oracle": -21.78553880107239
+    },
+    "time": {
+      "fixed": 61.70460566407246,
+      "zpd_hysteresis": 35.22958306801297,
+      "shallow_tree": 59.89729527973441,
+      "mlp_blackbox": -15.877737810898907,
+      "oracle": -24.563033364526405
+    },
+    "backtrack": {
+      "fixed": 49.46982250494483,
+      "zpd_hysteresis": 32.4215335346384,
+      "shallow_tree": 54.49603811192554,
+      "mlp_blackbox": -12.89078661046409,
+      "oracle": -20.090072165598883
+    },
+    "failure": {
+      "fixed": 63.10682250494483,
+      "zpd_hysteresis": 38.45103353463844,
+      "shallow_tree": 64.12153811192559,
+      "mlp_blackbox": -16.174286610464094,
+      "oracle": -25.023572165598864
+    }
+  },
+  "runtime_s": 194.7,
+  "label_flip_denominator": 60000
+}
